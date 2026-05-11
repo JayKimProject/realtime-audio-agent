@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Realtime Audio AI Agent</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 860px; margin: 40px auto; padding: 0 16px; }
+    button, select, input { font-size: 16px; padding: 10px; margin: 6px 0; }
+    #log { white-space: pre-wrap; background: #111; color: #eee; padding: 16px; border-radius: 10px; min-height: 260px; }
+  </style>
+</head>
+<body>
+  <h1>Realtime Audio AI Agent</h1>
+  <p>Voice-to-action, live translation, and streaming transcription demo.</p>
+
+  <label>Mode</label><br />
+  <select id="mode">
+    <option value="agent">Voice Agent</option>
+    <option value="translate">Live Translation</option>
+    <option value="transcribe">Streaming Transcription</option>
+  </select><br />
+
+  <label>Target language for translation</label><br />
+  <input id="targetLanguage" value="English" /> <br />
+
+  <button id="start">Start</button>
+  <button id="stop" disabled>Stop</button>
+
+  <h2>Events</h2>
+  <div id="log"></div>
+
+  <script type="module" src="/static/main.js"></script>
+</body>
+</html>
